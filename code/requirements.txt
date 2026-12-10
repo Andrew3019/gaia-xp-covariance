@@ -1,0 +1,7 @@
+numpy==2.4.6
+pandas==3.1.1
+scipy==1.17.1
+matplotlib==3.11.2
+astropy==8.0.3
+pyvo==1.10.0
+jupyterlab==4.6.6
